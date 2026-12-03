@@ -1,4 +1,6 @@
-# Hi, I'm Muhammad Adnan 👋
+<p align="center">
+  <img src="WhatsApp Image 2026-12-03 at 1.26.35 AM.jpeg" width="100%" alt="Muhammad Adnan - AI Engineer">
+</p># Hi, I'm Muhammad Adnan 👋
 
 ### AI Engineer | Artificial Intelligence Student
 
