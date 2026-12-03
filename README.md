@@ -32,6 +32,8 @@ I am an Artificial Intelligence student passionate about building intelligent so
 ---
 *Always learning, building and exploring AI.*
 
+
+
 <!--
 **ADNAN-ENGINEER786/ADNAN-ENGINEER786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.# Hi, I'm Muhammad Adnan 👋
 
@@ -76,3 +78,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ADNAN-ENGINEER786&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADNAN-ENGINEER786&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ADNAN-ENGINEER786&theme=tokyonight&hide_border=true" width="70%" />
+</p>
