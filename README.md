@@ -116,3 +116,16 @@ Here are some ideas to get you started:
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
+<h2 align="center">📈 Profile Visitors</h2>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ADNAN-ENGINEER786&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+</p>
+
+<h3 align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</h3>
+
+<p align="center">
+  <i>Build • Learn • Innovate</i>
+</p>
