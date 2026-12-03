@@ -88,3 +88,17 @@ Here are some ideas to get you started:
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ADNAN-ENGINEER786&theme=tokyonight&hide_border=true" width="70%" />
 </p>
+## 🚀 Featured Projects
+
+### 🤖 Artificial Intelligence Projects
+- AI & Machine Learning Projects
+- Deep Learning Experiments
+- Generative AI Applications
+
+### 📱 Android Development
+- Student Management System
+- Developed using Java and Android Studio
+- Student Records and Attendance Management
+
+### 🛠️ Technologies Used
+Python | Java | Machine Learning | Deep Learning | Android Studio
