@@ -90,7 +90,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center">
-  <i>🚀 Automatically updated GitHub activity and contribution streak</i>
+  <i>
 </p>
 
 <h2 align="center">📅 GitHub Journey</h2>
