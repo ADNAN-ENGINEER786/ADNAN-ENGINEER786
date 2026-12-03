@@ -102,3 +102,35 @@ Here are some ideas to get you started:
 
 ### 🛠️ Technologies Used
 Python | Java | Machine Learning | Deep Learning | Android Studio
+
+
+<!-- GITHUB ANALYTICS -->
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ADNAN-ENGINEER786&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADNAN-ENGINEER786&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+<h2 align="center">🔥 Contribution Streak</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ADNAN-ENGINEER786&theme=tokyonight&hide_border=true" width="75%" />
+</p>
+
+<h2 align="center">📈 Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ADNAN-ENGINEER786&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+<h2 align="center">📅 GitHub Journey</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub_Member-11_July_2026-1f6feb?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>Building • Learning • Innovating with AI 🚀</b>
+</p>
