@@ -124,3 +124,6 @@ Here are some ideas to get you started:
 <p align="center">
   <i>Build • Learn • Innovate</i>
 </p>
+<h3 align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</h3>
