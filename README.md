@@ -80,7 +80,7 @@ Here are some ideas to get you started:
 -->
 
 
-<h2 align="center">📅 <!-- GITHUB ANALYTICS --></h2>
+<h2 align="center">📅  GITHUB ANALYTICS </h2>
 
 
 <p align="center">
