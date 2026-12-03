@@ -78,30 +78,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ADNAN-ENGINEER786&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADNAN-ENGINEER786&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ADNAN-ENGINEER786&theme=tokyonight&hide_border=true" width="70%" />
-</p>
-## 🚀 Featured Projects
-
-### 🤖 Artificial Intelligence Projects
-- AI & Machine Learning Projects
-- Deep Learning Experiments
-- Generative AI Applications
-
-### 📱 Android Development
-- Student Management System
-- Developed using Java and Android Studio
-- Student Records and Attendance Management
-
-### 🛠️ Technologies Used
-Python | Java | Machine Learning | Deep Learning | Android Studio
 
 
 <!-- GITHUB ANALYTICS -->
@@ -128,7 +105,7 @@ Python | Java | Machine Learning | Deep Learning | Android Studio
 <h2 align="center">📅 GitHub Journey</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub_Member-11_July_2026-1f6feb?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Member-2_Dec_2026-1f6feb?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 <p align="center">
