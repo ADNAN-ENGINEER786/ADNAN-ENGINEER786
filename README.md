@@ -25,8 +25,7 @@ I am an Artificial Intelligence student passionate about building intelligent so
 - Git & GitHub
 - Machine Learning
 
-## Contact Me
-- Email: adnanaiengineer786@gmail.com
+
 
 ---
 
