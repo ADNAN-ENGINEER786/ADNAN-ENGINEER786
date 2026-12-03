@@ -83,24 +83,16 @@ Here are some ideas to get you started:
 
 <!-- GITHUB ANALYTICS -->
 
-<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ADNAN-ENGINEER786&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADNAN-ENGINEER786&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ADNAN-ENGINEER786&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADNAN-ENGINEER786&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p>
-
-<h2 align="center">🔥 Contribution Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ADNAN-ENGINEER786&theme=tokyonight&hide_border=true" width="75%" />
+  <img src="https://streak-stats.demolab.com?user=ADNAN-ENGINEER786&theme=tokyonight&hide_border=true" width="70%" />
 </p>
 
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ADNAN-ENGINEER786&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
 
 <h2 align="center">📅 GitHub Journey</h2>
 
