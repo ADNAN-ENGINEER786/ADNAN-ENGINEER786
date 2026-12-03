@@ -1,7 +1,67 @@
-## Hi there 👋
+# Hi, I'm Muhammad Adnan 👋
+
+### AI Engineer | Artificial Intelligence Student
+
+I am an Artificial Intelligence student passionate about building intelligent solutions and exploring modern AI technologies.
+
+## About Me
+- 🎓 BS Artificial Intelligence Student
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🧠 Exploring Deep Learning, NLP and LLMs
+- 🚀 Learning Generative AI and Agentic AI
+- 💻 Building practical AI projects
+
+## Areas of Interest
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- Large Language Models (LLMs)
+- Agentic AI
+
+## Technologies & Tools
+- Python
+- Git & GitHub
+- Machine Learning
+
+## Contact Me
+- Email: adnanaiengineer786@gmail.com
+
+---
+*Always learning, building and exploring AI.*
 
 <!--
-**ADNAN-ENGINEER786/ADNAN-ENGINEER786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ADNAN-ENGINEER786/ADNAN-ENGINEER786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.# Hi, I'm Muhammad Adnan 👋
+
+### AI Engineer | Artificial Intelligence Student
+
+I am an Artificial Intelligence student passionate about building intelligent solutions and exploring modern AI technologies.
+
+## About Me
+- 🎓 BS Artificial Intelligence Student
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🧠 Exploring Deep Learning, NLP and LLMs
+- 🚀 Learning Generative AI and Agentic AI
+- 💻 Building practical AI projects
+
+## Areas of Interest
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- Large Language Models (LLMs)
+- Agentic AI
+
+## Technologies & Tools
+- Python
+- Git & GitHub
+- Machine Learning
+
+## Contact Me
+- Email: adnanaiengineer786@gmail.com
+
+---
+*Always learning, building and exploring AI.*
 
 Here are some ideas to get you started:
 
