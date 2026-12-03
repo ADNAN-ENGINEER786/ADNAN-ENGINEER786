@@ -29,7 +29,6 @@ I am an Artificial Intelligence student passionate about building intelligent so
 - Email: adnanaiengineer786@gmail.com
 
 ---
-*Always learning, building and exploring AI.*
 
 
 
@@ -99,7 +98,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center">
-  <b>Building • Learning • Innovating with AI 🚀</b>
+  <b>
 </p>
 
 <h2 align="center">🌐 Connect With Me</h2>
