@@ -77,10 +77,6 @@ Here are some ideas to get you started:
 -->
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ADNAN-ENGINEER786&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADNAN-ENGINEER786&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
-</p>
 
 <h3 align="center">🔥 DAILY GITHUB STREAK</h3>
 
